@@ -258,5 +258,86 @@ section {
         align-items: stretch;
     }
 }
+.project-card {
+    background: #ffffff;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
 
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
 
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.project-card a {
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.project-card a:hover {
+    text-decoration: underline;
+}
+#projects {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+#projects h2 {
+    color: #1e293b;
+    margin-bottom: 30px;
+}
+
+.project-card {
+    display: inline-block;
+    width: 280px;
+    min-height: 200px;
+    margin: 15px;
+    padding: 25px;
+    vertical-align: top;
+    box-sizing: border-box;
+}
+.project-card a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin: 8px 4px;
+    font-weight: bold;
+}
+
+.project-card a:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .project-card {
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        margin: 15px auto;
+    }
+
+    #projects {
+        padding: 40px 15px;
+    }
+}
